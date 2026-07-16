@@ -33,3 +33,9 @@ node_modules/
 frontend/dist/
 frontend/.env
 .env
+
+git rm -r --cached designs
+git rm -r --cached testimonials
+
+designs/
+testimonials/
