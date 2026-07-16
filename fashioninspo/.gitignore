@@ -33,6 +33,5 @@ node_modules/
 frontend/dist/
 frontend/.env
 .env
-
 designs/
 testimonials/
